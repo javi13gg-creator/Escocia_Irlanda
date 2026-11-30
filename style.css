@@ -35,3 +35,19 @@ header .burgos-motto{display:flex;align-items:center;justify-content:center;gap:
 .country strong{margin-top:auto;padding-top:12px}
 @media(max-width:520px){.country .content{padding-top:76px}.country h2 .flag-svg{width:1.15em}}
 @media(max-width:350px){.country .content{padding-top:65px}}
+
+/* Cronología agrupada: los detalles comparten la misma fila que su actividad. */
+.timeline>.plan-entry{display:grid;grid-template-columns:110px minmax(0,1fr);gap:10px;padding:12px 0;align-items:start}
+.timeline>.plan-entry.untimed{grid-template-columns:minmax(0,1fr)}
+.plan-body{min-width:0;overflow-wrap:break-word}
+.plan-main strong{font-weight:750}
+.plan-body p{margin:5px 0 0;line-height:1.45}
+.plan-detail{color:var(--text);font-size:.92rem}
+.plan-label{font-size:.91rem;font-weight:650}
+.plan-warning{color:var(--accent);font-weight:650;font-size:.9rem}
+.timeline>.plan-entry.transfer .plan-main,.timeline>.plan-entry.transfer .plan-detail{color:var(--muted);font-size:.88rem}
+.timeline .plan-bullets{list-style:disc;padding:0 0 0 1.15em;margin:4px 0}
+.timeline .plan-bullets li{display:list-item;padding:1px 0;border:0;font-size:.92rem}
+.plan-substep{display:grid;grid-template-columns:minmax(72px,auto) minmax(0,1fr);gap:8px;margin-top:8px;padding-left:9px;border-left:2px solid var(--line);font-size:.9rem}
+.subtime{font-size:.78rem;color:var(--accent);font-weight:650}
+@media(max-width:520px){.timeline>.plan-entry{grid-template-columns:78px minmax(0,1fr);gap:8px;padding:10px 0}.plan-substep{grid-template-columns:1fr;gap:2px}.plan-detail,.timeline .plan-bullets li{font-size:.88rem}}
