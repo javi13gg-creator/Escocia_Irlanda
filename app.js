@@ -35,7 +35,66 @@ if(tab==="tips")h=card("Clima y consejos",country==="sc"?"<p>Edimburgo: 3–10 �
 if(tab==="pack"||tab==="todo"){let k=tab==="pack"?"packing":"todo-"+country;let arr=tab==="pack"?packing:pending[country],s=get(k);h=card(tab==="pack"?"Checklist de maleta":"Pendientes por cerrar",'<p class="muted">Marcadores personales, guardados únicamente en este dispositivo.</p>'+arr.map((x,i)=>'<label class="'+(s[i]?"done":"")+'"><input type="checkbox" '+(s[i]?"checked":"")+' onchange="mark(\''+k+'\','+i+',this.checked)"> '+E(x)+'</label>').join(""))}
 $("#app").innerHTML=h;tick()}
 function mark(k,i,v){let s=get(k);s[i]=v;save(k,s);render()}
-function dayCard(d){let h='<div class="muted">Día '+d.n+' · marzo 2027</div><h2>'+E(d.title)+'</h2>';if(d.n===7)h+='<div class="notice">Excursión pendiente de reserva. Itinerario de referencia: Paddywagon clásico, no visita Galway ciudad.</div>';if(d.n===8)h+='<div class="notice"><b>Excursión pendiente de elegir.</b> Alternativas: tren a Belfast + Allen’s (09:30–18:00), Paddywagon (09:45–16:00) o tour desde Dublín con Titanic. Confirmar trenes festivos antes de reservar.</div>';if(d.n===9)h+='<div class="notice"><b>¡Puntualidad absoluta en la cárcel!</b> Llegar 30 min antes. Entradas salen 28 días antes; objetivo 27 febrero a la 01:00 en España, por confirmar. Guinness incluye degustación pequeña y una pinta en Gravity Bar.</div>';if(d.n===10)h+='<div class="notice">Mañana pendiente de cerrar: Docklands, memorial de la hambruna, Phoenix Park o visitas pendientes. Salida hacia aeropuerto prevista a las 16:00.</div>';let open=false;for(const x of d.lines){if(!x||/^(🌅|🌇|🌄|🌙|✈️|📸)\s/.test(x)&&x.length<85){if(open){h+="</ul>";open=false}h+='<h3 class="section">'+E(x)+'</h3>';continue}if(!open){h+='<ul class="timeline">';open=true}let m=x.match(/^((?:🚗|🚶|🚌)\s*)?(\d{1,2}:\d{2}(?:\s*[–-]\s*\d{1,2}:\d{2})?)\s*[·:]?\s*(.*)$/);h+=m?'<li><span class="time">'+E((m[1]||"")+m[2])+'</span><span class="'+(m[1]?"move":"")+'">'+E(m[3])+'</span></li>':'<li><span>'+E(x)+'</span></li>'}if(open)h+="</ul>";h+='<div class="actions">'+(routes[d.n]?a("Abrir ruta",routes[d.n]):"")+(links[d.n]||[]).map(x=>a(...x)).join("")+'</div>';return '<article class="card">'+h+'</article>'}
+
+// Continuaciones del documento agrupadas bajo la actividad correspondiente.
+// Cada rango es [primera línea, última línea]; no altera el itinerario original.
+const itineraryGroups={
+  1:[[3,4]],
+  2:[[8,10],[18,19],[23,26]],
+  3:[[5,7],[8,9],[10,12],[15,16],[19,20],[23,28]],
+  4:[[15,17],[18,19],[26,32]],
+  5:[[3,13],[15,16],[21,22],[32,34],[37,38],[40,42],[43,45],[46,48]],
+  6:[[10,11],[19,20]],
+  7:[[1,2],[10,11],[14,20],[22,30],[32,35]],
+  8:[],
+  9:[[0,5],[8,11],[13,23],[25,26],[33,35]],
+  10:[]
+};
+const itineraryBullets={2:[24,25,26],3:[25,26,27,28],4:[29,30,31,32],5:[5,6,7,8,9,10,11],7:[17,18,19,20],9:[1,2,3,4,5]};
+function planningText(x){
+  const k=x.indexOf(": ");
+  if(k>0&&k<80&&!/https?:/.test(x.slice(0,k+1)))return '<strong>'+E(x.slice(0,k+1))+'</strong> '+E(x.slice(k+2));
+  return E(x);
+}
+function planningDetails(d,first,last){
+  let h="",bullets=false;
+  for(let i=first;i<=last;i++){
+    const x=d.lines[i];
+    if(!x)continue;
+    const bullet=(itineraryBullets[d.n]||[]).includes(i);
+    if(bullet){if(!bullets){h+='<ul class="plan-bullets">';bullets=true}h+='<li>'+planningText(x)+'</li>';continue}
+    if(bullets){h+="</ul>";bullets=false}
+    const m=x.match(/^(\d{1,2}:\d{2}(?:\s*[–-]\s*\d{1,2}:\d{2})?)\s*[·:]?\s*(.*)$/);
+    if(m){h+='<div class="plan-substep"><span class="subtime">'+E(m[1])+'</span><span>'+planningText(m[2])+'</span></div>';continue}
+    const label=/^(?:Durante la visita podremos conocer:|Lugares interesantes para el paseo:|Algunas opciones interesantes para tomar algo:|Algunos platos típicos recomendados para comer en esta zona:|Recorrido recomendado por los acantilados)$/.test(x);
+    const warning=/^(?:¡OJO|Pendiente:|Las entradas salen)/i.test(x);
+    h+='<p class="'+(label?"plan-label":warning?"plan-warning":"plan-detail")+'">'+planningText(x)+'</p>';
+  }
+  if(bullets)h+="</ul>";
+  return h;
+}
+function planningHTML(d){
+  let h="",open=false;const groups=new Map((itineraryGroups[d.n]||[]).map(([a,b])=>[a,b]));
+  for(let i=0;i<d.lines.length;i++){
+    const x=d.lines[i];if(!x)continue;
+    if(/^(🌅|🌇|🌄|🌙|✈️|📸)\s/.test(x)&&x.length<85){
+      if(open){h+="</ul>";open=false}
+      h+='<h3 class="section">'+E(x)+'</h3>';continue;
+    }
+    if(!open){h+='<ul class="timeline">';open=true}
+    const last=groups.get(i)??i;
+    const m=x.match(/^((?:🚗|🚶|🚌)\s*)?(\d{1,2}:\d{2}(?:\s*[–-]\s*\d{1,2}:\d{2})?)\s*[·:]?\s*(.*)$/);
+    const optional=d.n===5&&[40,43,46].includes(i);
+    const prep=d.n===9&&i===0;
+    const body=m?m[3]:x;
+    h+='<li class="plan-entry '+(m?"timed":"untimed")+(m&&m[1]?" transfer":"")+'">'+(m?'<span class="time">'+E((m[1]||"")+m[2])+'</span>':"")+'<div class="plan-body"><div class="plan-main">'+(optional||prep?'<strong>'+E(body)+'</strong>':planningText(body))+'</div>'+planningDetails(d,i+1,last)+'</div></li>';
+    i=last;
+  }
+  if(open)h+="</ul>";
+  return h;
+}
+
+function dayCard(d){let h='<div class="muted">Día '+d.n+' · marzo 2027</div><h2>'+E(d.title)+'</h2>';if(d.n===7)h+='<div class="notice">Excursión pendiente de reserva. Itinerario de referencia: Paddywagon clásico, no visita Galway ciudad.</div>';if(d.n===8)h+='<div class="notice"><b>Excursión pendiente de elegir.</b> Alternativas: tren a Belfast + Allen’s (09:30–18:00), Paddywagon (09:45–16:00) o tour desde Dublín con Titanic. Confirmar trenes festivos antes de reservar.</div>';if(d.n===9)h+='<div class="notice"><b>¡Puntualidad absoluta en la cárcel!</b> Llegar 30 min antes. Entradas salen 28 días antes; objetivo 27 febrero a la 01:00 en España, por confirmar. Guinness incluye degustación pequeña y una pinta en Gravity Bar.</div>';if(d.n===10)h+='<div class="notice">Mañana pendiente de cerrar: Docklands, memorial de la hambruna, Phoenix Park o visitas pendientes. Salida hacia aeropuerto prevista a las 16:00.</div>';h+=planningHTML(d);h+='<div class="actions">'+(routes[d.n]?a("Abrir ruta",routes[d.n]):"")+(links[d.n]||[]).map(x=>a(...x)).join("")+'</div>';return '<article class="card">'+h+'</article>'}
 function renderDays(){const ds=DAYS.filter(d=>country==="sc"?d.n<=5:d.n>=6),el=$("#daylist");if(!el)return;if(query.trim()){el.innerHTML=ds.filter(d=>JSON.stringify(d).toLowerCase().includes(query.toLowerCase())).map(dayCard).join("")||"<p>No hay resultados.</p>";return}const d=ds.find(x=>x.n===day)||ds[0];el.innerHTML='<div class="chips">'+ds.map(x=>'<button class="'+(x.n===d.n?"on":"")+'" onclick="go(\'day\','+x.n+')">Día '+x.n+'<br><small>'+String(x.n+18)+' mar</small></button>').join("")+'</div>'+dayCard(d)+'<div class="pager">'+(d.n>1?'<button onclick="select(\''+(d.n===6?"sc":country)+'\','+(d.n-1)+')">← '+(d.n===6?"Volver a Escocia":"Anterior")+'</button>':"<span></span>")+(d.n<10?'<button class="on" onclick="select(\''+(d.n===5?"ie":country)+'\','+(d.n+1)+')">'+(d.n===5?"Continuar a Irlanda 🇮🇪":"Siguiente")+" →</button>":"")+'</div>'}
 function tick(){let now=new Date(),format=z=>new Intl.DateTimeFormat("es-ES",{timeZone:z,hour:"2-digit",minute:"2-digit",second:"2-digit"}).format(now);if($("#es"))$("#es").textContent=format("Europe/Madrid");if($("#local"))$("#local").textContent=format(country==="ie"?"Europe/Dublin":"Europe/London");let ms=new Date("2027-03-19T18:45:00+01:00")-now;if($("#count"))$("#count").textContent=ms>0?Math.floor(ms/86400000)+" d "+Math.floor(ms/3600000)%24+" h":"¡En marcha!";}
 window.addEventListener("hashchange",fromHash);fromHash();setInterval(tick,1000);
