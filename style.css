@@ -74,3 +74,9 @@ body[data-country=ie] .weather-now{background:linear-gradient(135deg,#168765,#12
 .map-stops button{white-space:normal;text-align:left;font-size:.8rem;padding:5px 9px}
 @media(max-width:520px){.timeline.compact-plan li{grid-template-columns:82px minmax(0,1fr);gap:8px}.timeline.compact-plan .time{font-size:.76rem}.weather-now,.weather-future{padding:10px}.weather-grid{gap:7px}.weather-grid small{font-size:.68rem}.weather-grid .temp{font-size:1.4rem}.day-map{height:290px}}
 @media(max-width:350px){.weather-grid{grid-template-columns:1fr}}
+
+/* Desplazamientos en coche: menos peso visual que las visitas. */
+.timeline.compact-plan li.car-transfer{font-size:.84rem;color:var(--muted);padding:4px 0;border-bottom-color:transparent;align-items:baseline}
+.timeline.compact-plan .car-transfer .time{font-size:.76rem;font-weight:500;color:var(--muted)}
+.car-transfer .car-icon{font-size:.9em;margin-right:3px}
+@media(max-width:520px){.timeline.compact-plan li.car-transfer{font-size:.79rem}.timeline.compact-plan .car-transfer .time{font-size:.71rem}}
