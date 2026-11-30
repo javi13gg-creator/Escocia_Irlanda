@@ -82,3 +82,6 @@ body[data-country=ie] .weather-now{background:linear-gradient(135deg,#168765,#12
 @media(max-width:520px){.timeline.compact-plan li.car-transfer,.timeline.compact-plan li.walk-transfer{font-size:.79rem}.timeline.compact-plan .car-transfer .time,.timeline.compact-plan .walk-transfer .time{font-size:.71rem}}
 
 .check-progress{display:block;width:100%;height:10px;accent-color:var(--accent);margin:0 0 12px}
+
+/* Coincidencias visibles en búsqueda y guía */
+mark.search-hit{background:#ffdf62;color:#382600;border-radius:3px;padding:0 2px;font-weight:750;box-decoration-break:clone;-webkit-box-decoration-break:clone;scroll-margin-top:85px}.search-context{margin-top:14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--tint)}.search-context p{margin:5px 0;font-size:.88rem;overflow-wrap:anywhere}.search-context .search-context-title{font-weight:750}.search-context button{white-space:normal;margin-top:8px}.search-count{margin:8px 0}
