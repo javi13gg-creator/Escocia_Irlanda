@@ -23,3 +23,15 @@ nav .flag-svg{width:24px;vertical-align:-3px}
 @media(prefers-reduced-motion:reduce){.country{transition:none}}
 
 header .burgos-motto{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px auto 16px;font-weight:650;font-style:italic;color:#fff;font-size:clamp(.85rem,3.8vw,1.08rem)}.burgos-flag{width:32px;height:auto;flex:none;display:block;border-radius:3px;box-shadow:0 2px 6px #0004}
+
+/* Alinear el contenido de las dos tarjetas independientemente de su longitud */
+.choices{align-items:stretch}
+.country{justify-content:flex-start;border-bottom:7px solid transparent}
+.country.sc{border-bottom-color:#3777a7}
+.country.ie{border-bottom-color:#e49a42}
+.country .content{display:flex;flex-direction:column;flex:1;min-width:0;padding-top:115px}
+.country .eyebrow{min-height:2.5em}
+.country h2{flex-wrap:nowrap}
+.country strong{margin-top:auto;padding-top:12px}
+@media(max-width:520px){.country .content{padding-top:76px}.country h2 .flag-svg{width:1.15em}}
+@media(max-width:350px){.country .content{padding-top:65px}}
