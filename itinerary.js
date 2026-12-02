@@ -212,10 +212,10 @@ const DAYS = [
   },
   {
     "n": 7,
-    "title": "Jueves 25 de marzo → Moher y costa occidental (provisional)",
+    "title": "Jueves 25 de marzo → Acantilados de Moher · excursión reservada",
     "lines": [
       "Ruta: Dublín → costa atlántica → Acantilados de Moher → The Burren → Galway → Dublín.",
-      "EXCURSIÓN QUE HIZO JORGE, PDTE COGER ALGO:",
+      "PROPUESTA ANTERIOR · PARADAS Y HORARIOS NO CONFIRMADOS:",
       "Cliffs of Moher Tour from Dublin",
       "🌅 Mañana",
       "06:45–07:15 · Desayuno y preparación: Levantarse, desayunar y preparar una mochila pequeña con agua, algo de comida, ropa de abrigo y chubasquero para pasar el día fuera.",
