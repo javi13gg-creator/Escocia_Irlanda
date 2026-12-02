@@ -799,7 +799,7 @@ const DAY_DATA = {
       -9.426,
       "4–11 °C (costa, orientativo)"
     ],
-    "summary": "Excursión provisional Paddywagon clásica: costa atlántica, Kinvara, The Burren, Moher y Bunratty. No visita Galway ciudad.",
+    "summary": "Excursión a los acantilados de Moher reservada en GetYourGuide para el jueves 25 de marzo. Horarios y paradas de la ficha reservada pendientes de verificar.",
     "pack": [
       "Chubasquero cortavientos",
       "Calzado impermeable",
@@ -810,60 +810,16 @@ const DAY_DATA = {
     ],
     "plan": [
       [
-        "06:45–07:15",
-        "Desayuno"
+        "Mañana",
+        "Desayuno y traslado al punto de encuentro (hora pendiente)"
       ],
       [
-        "07:15–07:50",
-        "Punto de encuentro"
+        "Excursión",
+        "Acantilados de Moher · paradas y duración por confirmar"
       ],
       [
-        "08:00",
-        "Salida de Dublín"
-      ],
-      [
-        "09:15–09:35",
-        "Parada café"
-      ],
-      [
-        "10:50–11:10",
-        "Kinvara y Dunguaire"
-      ],
-      [
-        "11:10–11:50",
-        "Wild Atlantic Way"
-      ],
-      [
-        "11:50–12:30",
-        "The Burren"
-      ],
-      [
-        "12:30–13:30",
-        "Liscannor y comida"
-      ],
-      [
-        "13:45–15:15",
-        "Acantilados de Moher"
-      ],
-      [
-        "15:15–16:15",
-        "Bus a Bunratty"
-      ],
-      [
-        "16:15–16:45",
-        "Castillo de Bunratty · exterior"
-      ],
-      [
-        "16:45–20:00",
-        "Regreso a Dublín"
-      ],
-      [
-        "20:30–22:00",
-        "Cena"
-      ],
-      [
-        "22:00–23:00",
-        "Pubs (opcional)"
+        "Noche",
+        "Regreso a Dublín y cena (hora pendiente)"
       ]
     ],
     "mode": "driving",
@@ -874,34 +830,9 @@ const DAY_DATA = {
         -6.2603
       ],
       [
-        "Kinvara",
-        53.139,
-        -8.938
-      ],
-      [
-        "The Burren (zona)",
-        53.08,
-        -9.15
-      ],
-      [
-        "Liscannor",
-        52.939,
-        -9.394
-      ],
-      [
         "Cliffs of Moher",
         52.971,
         -9.426
-      ],
-      [
-        "Bunratty Castle",
-        52.696,
-        -8.812
-      ],
-      [
-        "Dublín",
-        53.3498,
-        -6.2603
       ]
     ]
   },
