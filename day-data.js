@@ -799,7 +799,7 @@ const DAY_DATA = {
       -9.426,
       "4–11 °C (costa, orientativo)"
     ],
-    "summary": "Excursión a los acantilados de Moher reservada en GetYourGuide para el jueves 25 de marzo. Horarios y paradas de la ficha reservada pendientes de verificar.",
+    "summary": "Excursión reservada con Buendía vía GetYourGuide: acantilados de Moher, paisaje del Burren y Galway. 13 horas, orden de invierno. Horario orientativo suponiendo salida a las 07:00; confirmar bono.",
     "pack": [
       "Chubasquero cortavientos",
       "Calzado impermeable",
@@ -810,29 +810,80 @@ const DAY_DATA = {
     ],
     "plan": [
       [
-        "Mañana",
-        "Desayuno y traslado al punto de encuentro (hora pendiente)"
+        "06:00–06:30",
+        "Desayuno y preparación"
       ],
       [
-        "Excursión",
-        "Acantilados de Moher · paradas y duración por confirmar"
+        "06:30–06:45",
+        "Llegada al Arlington Hotel · 15 min antes"
       ],
       [
-        "Noche",
-        "Regreso a Dublín y cena (hora pendiente)"
+        "07:00–11:00",
+        "🚌 Autobús hacia Moher"
+      ],
+      [
+        "11:00–12:30",
+        "Acantilados de Moher · visita y tiempo libre"
+      ],
+      [
+        "12:30–13:30",
+        "🚌 Autobús hacia The Burren"
+      ],
+      [
+        "13:30–13:45",
+        "The Burren · parada fotográfica"
+      ],
+      [
+        "13:45–14:45",
+        "🚌 Autobús hacia Galway · posible paso por Dunguaire"
+      ],
+      [
+        "14:45–16:45",
+        "Galway · visita, tiempo libre y comida"
+      ],
+      [
+        "16:45–20:00",
+        "🚌 Regreso a Dublín"
+      ],
+      [
+        "20:00–20:30",
+        "Regreso al alojamiento"
+      ],
+      [
+        "20:30–22:00",
+        "Cena en Dublín"
+      ],
+      [
+        "22:00–23:00",
+        "Pubs (opcional)"
       ]
     ],
     "mode": "driving",
     "stops": [
       [
-        "Dublín",
-        53.3498,
-        -6.2603
+        "Arlington Hotel, Dublín",
+        53.3474,
+        -6.2609
       ],
       [
         "Cliffs of Moher",
         52.971,
         -9.426
+      ],
+      [
+        "The Burren (zona, parada por concretar)",
+        53.08,
+        -9.15
+      ],
+      [
+        "Galway · centro",
+        53.2734,
+        -9.0515
+      ],
+      [
+        "Arlington Hotel, Dublín",
+        53.3474,
+        -6.2609
       ]
     ]
   },
