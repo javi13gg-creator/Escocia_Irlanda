@@ -79,12 +79,12 @@ const DAY_DATA = {
         "Coche a Doune"
       ],
       [
-        "08:05–08:45",
+        "08:05–08:40",
         "Castillo de Doune · exterior"
       ],
       [
         "08:40–09:00",
-        "Coche a Kilmahog (horario solapado, revisar)"
+        "Coche a Kilmahog"
       ],
       [
         "09:00–09:30",
@@ -651,14 +651,14 @@ const DAY_DATA = {
     ]
   },
   "6": {
-    "hotel": "Dublín · pendiente de reservar",
+    "hotel": "Staycity Aparthotels Dublin, Augustine · reservado · 241 €/persona",
     "weather": [
       "Dublín",
       53.3498,
       -6.2603,
       "4–11 °C"
     ],
-    "summary": "Vuelo a Irlanda, reunión de los nueve y primera tarde por el centro histórico sin empezar visitas antes de comer juntos.",
+    "summary": "Vuelo a Irlanda, reunión de los nueve y primera tarde por el centro histórico sin empezar visitas antes de comer juntos. Alojamiento reservado en Staycity Augustine.",
     "pack": [
       "Pasaporte",
       "Tarjeta de embarque",
@@ -682,7 +682,7 @@ const DAY_DATA = {
       ],
       [
         "12:00–13:00",
-        "Dejar maletas y esperar al grupo"
+        "Dejar maletas en Staycity Augustine (confirmar consigna; check-in desde 15:00)"
       ],
       [
         "14:00–15:00",
@@ -792,7 +792,7 @@ const DAY_DATA = {
     ]
   },
   "7": {
-    "hotel": "Dublín · pendiente de reservar",
+    "hotel": "Staycity Aparthotels Dublin, Augustine · reservado · 241 €/persona",
     "weather": [
       "Acantilados de Moher",
       52.971,
@@ -888,7 +888,7 @@ const DAY_DATA = {
     ]
   },
   "8": {
-    "hotel": "Dublín · pendiente de reservar",
+    "hotel": "Staycity Aparthotels Dublin, Augustine · reservado · 241 €/persona",
     "weather": [
       "Calzada del Gigante",
       55.24,
@@ -970,14 +970,14 @@ const DAY_DATA = {
     ]
   },
   "9": {
-    "hotel": "Dublín · pendiente de reservar",
+    "hotel": "Staycity Aparthotels Dublin, Augustine · reservado · 241 €/persona",
     "weather": [
       "Dublín",
       53.3498,
       -6.2603,
       "4–11 °C"
     ],
-    "summary": "Cárcel, Guinness con degustación y pinta incluida, sushi y visitas interiores del centro.",
+    "summary": "Kilmainham pendiente, Guinness reservada a las 12:45 (9 entradas), sushi y San Patricio. Christ Church opcional; Book of Kells preferentemente el domingo.",
     "pack": [
       "Entradas y reservas",
       "Monedas exactas o Leap Card",
@@ -1000,39 +1000,43 @@ const DAY_DATA = {
       ],
       [
         "10:00–11:45",
-        "Kilmainham Gaol · visita y museo"
+        "Kilmainham Gaol · visita y museo (pendiente)"
       ],
       [
         "11:45–12:10",
         "Caminar a Guinness"
       ],
       [
-        "12:15–14:30",
-        "Guinness Storehouse · degustación y Gravity Bar"
+        "12:10–12:45",
+        "Margen y acceso a Guinness"
       ],
       [
-        "14:35–15:35",
-        "Comida en Panda Sushi"
+        "12:45–15:00",
+        "Guinness Storehouse · RESERVADO · degustación y Gravity Bar"
       ],
       [
-        "15:35–15:55",
+        "15:00–15:05",
+        "Caminar a Panda Sushi"
+      ],
+      [
+        "15:05–16:05",
+        "Comida en Panda Sushi (propuesta, pendiente)"
+      ],
+      [
+        "16:05–16:25",
         "Caminar a San Patricio"
       ],
       [
-        "15:55–16:40",
-        "Catedral San Patricio"
+        "16:25–17:10",
+        "Catedral San Patricio (confirmar horario festivo)"
       ],
       [
-        "16:50–17:30",
-        "Christ Church (opcional)"
+        "17:20–18:00",
+        "Christ Church (opcional, solo si permite acceso)"
       ],
       [
-        "17:45–19:15",
-        "Book of Kells (confirmar horario)"
-      ],
-      [
-        "19:15–20:00",
-        "Compras y paseo"
+        "18:00–20:00",
+        "Paseo, compras y descanso"
       ],
       [
         "20:00–21:30",
@@ -1071,11 +1075,6 @@ const DAY_DATA = {
         -6.271
       ],
       [
-        "Trinity College",
-        53.3438,
-        -6.2546
-      ],
-      [
         "O'Reilly's Bar",
         53.347,
         -6.255
@@ -1083,14 +1082,14 @@ const DAY_DATA = {
     ]
   },
   "10": {
-    "hotel": "Sin alojamiento · regreso a España",
+    "hotel": "Staycity Augustine · checkout antes de las 11:00 · confirmar consigna",
     "weather": [
       "Dublín",
       53.3498,
       -6.2603,
       "4–11 °C"
     ],
-    "summary": "Última mañana libre, visitas aún por cerrar y vuelo a Madrid. Cambio de hora durante la madrugada.",
+    "summary": "Última mañana libre. Propuesta: Book of Kells a primera hora, checkout y consigna antes de la visita, pendientes del centro y vuelo a Madrid. Cambio de hora durante la madrugada.",
     "pack": [
       "Pasaporte",
       "Tarjeta de embarque",
@@ -1100,16 +1099,24 @@ const DAY_DATA = {
     ],
     "plan": [
       [
-        "Mañana",
-        "Desayuno, checkout y consigna"
+        "08:00–09:00",
+        "Desayuno, checkout y dejar equipaje (confirmar consigna)"
       ],
       [
-        "Por decidir",
-        "Docklands, Phoenix Park o visitas pendientes"
+        "09:30–11:00",
+        "Book of Kells · propuesta, confirmar apertura de Pascua y entradas"
+      ],
+      [
+        "11:00–14:30",
+        "Paseo por el centro, visitas pendientes y comida"
+      ],
+      [
+        "14:30–16:00",
+        "Regreso a Staycity y recoger maletas"
       ],
       [
         "16:00",
-        "Recoger maletas y traslado al aeropuerto"
+        "Traslado al aeropuerto"
       ],
       [
         "19:30–23:10",
@@ -1118,6 +1125,11 @@ const DAY_DATA = {
     ],
     "mode": "driving",
     "stops": [
+      [
+        "Trinity College (propuesto)",
+        53.3438,
+        -6.2546
+      ],
       [
         "Centro de Dublín",
         53.3498,
