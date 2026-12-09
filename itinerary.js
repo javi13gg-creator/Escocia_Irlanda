@@ -6,7 +6,7 @@ const DAYS = [
     "lines": [
       "✈️ Llegada y noche",
       "Llegada a las 20:45 h: Llegada al aeropuerto de Edimburgo tras el vuelo directo desde Madrid.",
-      "Recogida del alquiler en el aeropuerto al aterrizar. Furgoneta para 8. Sobre las 22:00",
+      "Recogida de la furgoneta reservada con Budget en el aeropuerto al aterrizar. Sobre las 22:00",
       "Tras recoger el alquiler, viaje: aeropuerto de Edimburgo → Stirling. Unos 45 mins",
       "Dejar previsto algo de cena por la llegada tardía o buscar opciones rápidas por allí.",
       "Alojamiento 392,94 € reservado y pagado Stirling: Holiday Inn Express"
@@ -111,7 +111,7 @@ const DAYS = [
       "🚗 17:00–18:15 · Desplazamiento al alojamiento de Edimburgo (1 hora y 15 minutos). Atravesaremos el estuario del río Forth por el Queensferry Crossing, desde donde podremos contemplar los famosos puentes que conectan Fife con Edimburgo.",
       "18:15–18:35 · Llegada al alojamiento y descarga del equipaje: Entrada al apartamento, reparto de habitaciones y organización de las maletas. El grupo podrá quedarse descansando o comenzar a conocer los alrededores mientras los conductores devuelven los vehículos.",
       "🚗 18:35–19:15 · Desplazamiento al aeropuerto de Edimburgo (40 minutos).",
-      "19:15–20:00 · Repostaje y devolución de los coches de alquiler",
+      "19:15–20:00 · Repostaje y devolución de la furgoneta Budget",
       "20:00–21:00 · Regreso de los conductores al centro de Edimburgo: Regreso en tranvía, autobús o taxi. El trayecto en tranvía desde el aeropuerto hasta el centro dura aproximadamente 30 minutos, sin contar esperas ni el paseo hasta el alojamiento.",
       "🌙 Noche",
       "21:00–22:15 · Cena en Edimburgo: Primera cena en la capital escocesa. Podemos acercarnos a Grassmarket o al entorno de la Royal Mile, donde encontraremos numerosos pubs tradicionales y bastante ambiente.",
@@ -215,7 +215,7 @@ const DAYS = [
     "title": "Jueves 25 de marzo → Acantilados de Moher, The Burren y Galway",
     "lines": [
       "Excursión reservada · Buendía / GetYourGuide · 13 horas",
-      "Horarios estimados tomando las 07:00 como salida de ejemplo. Confirmar hora en el bono. En marzo el recorrido publicado comienza en Moher, sigue por Burren y termina en Galway. Bunratty y Ennis permanecen en la URL antigua, pero no en la ruta publicada. Si el bono muestra otra variante, prevalece el bono.",
+      "Salida confirmada a las 07:00 desde el exterior del Arlington Hotel. Horarios de las paradas orientativos. En marzo el recorrido publicado comienza en Moher, sigue por Burren y termina en Galway. Bunratty y Ennis permanecen en la URL antigua, pero no en la ruta publicada. Si el bono muestra otra variante, prevalece el bono.",
       "🌅 Mañana",
       "06:00–06:30 · Desayuno y preparación: Agua, tentempié, chubasquero, ropa de abrigo y calzado con buen agarre.",
       "06:30–06:45 · Punto de encuentro: Frente al Arlington Hotel, 23–25 Bachelors Walk, junto a O’Connell Bridge. Llegar al menos 15 minutos antes de la salida real. El guía no espera a los retrasados.",

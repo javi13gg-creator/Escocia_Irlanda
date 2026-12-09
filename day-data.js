@@ -799,7 +799,7 @@ const DAY_DATA = {
       -9.426,
       "4–11 °C (costa, orientativo)"
     ],
-    "summary": "Excursión reservada con Buendía vía GetYourGuide: acantilados de Moher, paisaje del Burren y Galway. 13 horas, orden de invierno. Horario orientativo suponiendo salida a las 07:00; confirmar bono.",
+    "summary": "Excursión reservada con Buendía vía GetYourGuide: acantilados de Moher, paisaje del Burren y Galway. 13 horas, orden de invierno. Salida confirmada a las 07:00 desde el exterior del Arlington Hotel; horarios de las paradas orientativos.",
     "pack": [
       "Chubasquero cortavientos",
       "Calzado impermeable",
