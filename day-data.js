@@ -1015,27 +1015,27 @@ const DAY_DATA = {
         "Guinness Storehouse · RESERVADO · degustación y Gravity Bar"
       ],
       [
-        "15:00–15:05",
-        "Caminar a Panda Sushi"
+        "15:00–15:15",
+        "Salir de Guinness y caminar a Panda Sushi"
       ],
       [
-        "15:05–16:05",
+        "15:15–16:15",
         "Comida en Panda Sushi (propuesta, pendiente)"
       ],
       [
-        "16:05–16:25",
+        "16:15–16:35",
         "Caminar a San Patricio"
       ],
       [
-        "16:25–17:10",
+        "16:35–17:20",
         "Catedral San Patricio (confirmar horario festivo)"
       ],
       [
-        "17:20–18:00",
+        "17:30–18:10",
         "Christ Church (opcional, solo si permite acceso)"
       ],
       [
-        "18:00–20:00",
+        "18:10–20:00",
         "Paseo, compras y descanso"
       ],
       [
