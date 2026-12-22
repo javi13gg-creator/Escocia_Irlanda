@@ -658,7 +658,7 @@ const DAY_DATA = {
       -6.2603,
       "4–11 °C"
     ],
-    "summary": "Vuelo a Irlanda, reunión de los nueve y primera tarde por el centro histórico sin empezar visitas antes de comer juntos. Alojamiento reservado en Staycity Augustine.",
+    "summary": "Llegada desde Madrid a las 12:10 (provisional, verificar billete), reunión de los nueve y primera tarde por el centro histórico sin empezar visitas antes de comer juntos. Alojamiento reservado en Staycity Augustine.",
     "pack": [
       "Pasaporte",
       "Tarjeta de embarque",
@@ -674,7 +674,7 @@ const DAY_DATA = {
       ],
       [
         "07:00",
-        "Transporte al aeropuerto"
+        "Transporte al aeropuerto por confirmar"
       ],
       [
         "09:30–10:50",
