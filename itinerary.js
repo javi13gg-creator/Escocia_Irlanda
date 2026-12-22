@@ -1,4 +1,4 @@
-// Itinerario de referencia: documento de viaje, 30/11/2026. Estados no confirmados se mantienen como pendientes.
+// Itinerario de referencia: documento de viaje, 22/12/2026. Estados no confirmados se mantienen como pendientes.
 const DAYS = [
   {
     "n": 1,
@@ -187,10 +187,10 @@ const DAYS = [
       "✈️ Dublín · 6 + 3 personas",
       "🌅 Mañana",
       "06:15–07:00 · Desayuno y recogida del alojamiento: Desayunar, preparar el equipaje",
-      "07:00 Transporte privado para los 6.",
-      "Vuelo temprano a Dublín (09:30 – 10:50 h) | 12:50 llega el vuelo de el resto del grupo.",
+      "07:00 · Confirmar transporte privado al aeropuerto para los seis.",
+      "Vuelo temprano a Dublín (09:30 – 10:50 h) | Llegada desde Madrid prevista a las 12:10 (verificar billete).",
       "12:00–13:00 · Dejar maletas en Staycity Aparthotels Dublin, Augustine (reservado, 241 €/persona). Check-in desde 15:00; confirmar consigna antes de llegar.",
-      "14:00 Llegan el resto del grupo.",
+      "14:00 · Encuentro de los nueve en el centro, según el traslado.",
       "14:00 - 15:00 Comer cuando estemos todos",
       "🌇 Tarde",
       "15:30–16:00 · Trinity College: Primera visita a la histórica universidad de Dublín. Paseo por sus patios y edificios universitarios, dejando la visita a la biblioteca para otro día. Si tenéis suerte, veréis en el propio campus a universitarios practicando EF y sus deportes guays. Dice la leyenda que el día que te gradúas tienes que pasar por debajo del arco de la entrada (lo veréis), pero que si pasas antes nunca llegas a terminar la carrera.",
