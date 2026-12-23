@@ -507,7 +507,7 @@ const DAY_DATA = {
       ],
       [
         "09:30–11:45",
-        "Castillo de Edimburgo"
+        "Castillo de Edimburgo · Reservado · 28 € por persona"
       ],
       [
         "11:45–12:15",
