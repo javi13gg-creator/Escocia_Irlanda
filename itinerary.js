@@ -19,7 +19,7 @@ const DAYS = [
       "Abrir ruta del sábado (Día 2)",
       "🌅 Mañana",
       "Desayuno incluido hotel, prontito para aprovechar horas de luz.",
-      "07:00–07:45 · Wallace Monument: Monumento dedicado a William Wallace, situado sobre la colina de Abbey Craig, desde donde se tienen unas magníficas vistas de Stirling, su castillo y el río Forth. Subida andando, fotografías y visita exterior.",
+      "07:00–07:45 · Wallace Monument (exterior, reajustar la ruta si entramos): Monumento dedicado a William Wallace, situado sobre la colina de Abbey Craig, desde donde se tienen unas magníficas vistas de Stirling, su castillo y el río Forth. Subida andando, fotografías y visita exterior.",
       "🚗 07:45–08:05 · Desplazamiento al castillo de Doune (20 minutos).",
       "08:05 - 08:40 · Castillo de Doune: Fortaleza medieval del siglo XIV, famosa por aparecer en Juego de Tronos como Invernalia, además de Outlander y Los caballeros de la mesa cuadrada. Paseo por los alrededores, fotografías y vistas exteriores del castillo.",
       "🚗 08:40–09:00 · Desplazamiento a Kilmahog (20 minutos).",
@@ -35,7 +35,7 @@ const DAYS = [
       "🌄 Tarde",
       "🚗 15:00–15:55 · Desplazamiento a Glenfinnan (55 minutos). El recorrido bordea Loch Linnhe, atraviesa Fort William y continúa por la carretera A830 junto a Loch Eil.",
       "15:55–17:10 · Viaducto de Glenfinnan: El famoso viaducto de 21 arcos por el que circula el Expreso de Hogwarts en las películas de Harry Potter. Caminata desde el aparcamiento hasta el mirador elevado para conseguir la fotografía clásica del viaducto. Tiempo para contemplar también Loch Shiel y el monumento de Glenfinnan.",
-      "Pendiente: comprobar calendario del tren Jacobite.",
+      "Consultar el calendario del Jacobite para saber si coincide con la parada en Glenfinnan.",
       "17:10–17:40 · Loch Shiel y monumento de Glenfinnan (opcional): Paseo por la orilla del lago, rodeado de montañas y con unas vistas espectaculares. Lugar relacionado con el levantamiento jacobita de 1745 y escenario también de Harry Potter.",
       "🚗 17:40–18:10 · Regreso a Fort William (30 minutos).",
       "🌙 Noche",
@@ -165,7 +165,7 @@ const DAYS = [
       "La puesta de sol será aproximadamente a las 18:33, por lo que llegaremos con margen para disfrutar de la luz dorada.",
       "🚶 18:50–19:10 · Bajada de Calton Hill y regreso al centro (20 minutos).",
       "🌙 Noche",
-      "19:15–21:00 · Cena de despedida de Escocia: Última cena del viaje por Escocia en algún restaurante o pub tradicional del centro de Edimburgo.",
+      "19:15–21:00 · Cena de despedida de Escocia. Valorar reservar mesa para ocho. Última cena del viaje por Escocia en algún restaurante o pub tradicional del centro de Edimburgo.",
       "Buena oportunidad para probar algún plato escocés que nos haya quedado pendiente, acompañado de una cerveza local o un whisky.",
       "📸 Visitas adicionales opcionales",
       "Dean Village",
@@ -190,7 +190,7 @@ const DAYS = [
       "07:00 · Confirmar transporte privado al aeropuerto para los seis.",
       "Vuelo temprano a Dublín (09:30 – 10:50 h) | Llegada desde Madrid prevista a las 12:10 (verificar billete).",
       "12:00–13:00 · Dejar maletas en Staycity Aparthotels Dublin, Augustine (reservado, 241 €/persona). Check-in desde 15:00; confirmar consigna antes de llegar.",
-      "14:00 · Encuentro de los nueve en el centro, según el traslado.",
+      "Coordinar el traslado de ambos grupos desde el aeropuerto a Staycity. 14:00 · Encuentro de los nueve en el centro, según el traslado.",
       "14:00 - 15:00 Comer cuando estemos todos",
       "🌇 Tarde",
       "15:30–16:00 · Trinity College: Primera visita a la histórica universidad de Dublín. Paseo por sus patios y edificios universitarios, dejando la visita a la biblioteca para otro día. Si tenéis suerte, veréis en el propio campus a universitarios practicando EF y sus deportes guays. Dice la leyenda que el día que te gradúas tienes que pasar por debajo del arco de la entrada (lo veréis), pero que si pasas antes nunca llegas a terminar la carrera.",
@@ -238,11 +238,11 @@ const DAYS = [
     "n": 8,
     "title": "Viernes 26 de marzo → Belfast y costa de Irlanda del Norte",
     "lines": [
-      "Ruta propuesta: Dublín → Belfast → Carrickfergus → Costa de Antrim → Carrick-a-Rede → Calzada del Gigante → Castillo de Dunluce → The Dark Hedges → Belfast → Dublín.",
-      "PDTE BUSCAR EXCURSION!! IGUAL COMPENSA TREN A BELFAST Y COGER DESDE ALLÍ",
-      "🌅 Mañana",
-      "🌇 Tarde",
-      "🌙 Noche"
+      "Excursión en español desde Dublín a Belfast y la Calzada del Gigante para nueve. Pendiente de compra.",
+      "Ruta orientativa según el operador · Dublín → Carrickfergus → costa de Antrim → Carrick-a-Rede → The Dark Hedges → Calzada del Gigante → castillo de Dunluce → Belfast → Dublín.",
+      "🌅 Mañana · Consultar en el bono la hora y el punto de encuentro en Dublín.",
+      "🌇 Tarde · Seguir los tiempos de visita y los puntos de recogida del guía.",
+      "🌙 Noche · Regreso a Dublín. Anotar en el presupuesto el coste de Moher, Belfast y las entradas adicionales."
     ]
   },
   {
@@ -287,7 +287,7 @@ const DAYS = [
       "Si no abre el domingo, decidir si adelantar Book of Kells al sábado renunciando a las visitas interiores de las catedrales.",
       "18:10–20:00 · Paseo por el centro y últimas compras: Tiempo libre para comprar recuerdos, recorrer alguna calle pendiente o regresar al alojamiento para prepararnos para la noche. Tienda típica: Carrolls (hay por todos sitios).",
       "🌙 Noche",
-      "20:00–21:30 · Cena de despedida en Dublín: Última cena todos juntos del viaje. Buscar algún pub tradicional irlandés donde cenar y disfrutar del ambiente del sábado.",
+      "20:00–21:30 · Cena de despedida en Dublín. Valorar reservar para nueve. Última cena todos juntos del viaje. Buscar algún pub tradicional irlandés donde cenar y disfrutar del ambiente del sábado.",
       "21:30 en adelante · O'Reilly's bar. Cañas más baratas aquí (al este de la ciudad, para que lo tengáis en cuenta). Para cualquier día por la tarde. El bar parece que no lo vais a ver, qué está así un poco metido para dentro, debajo de unas vías de tren."
     ]
   },
@@ -298,7 +298,7 @@ const DAYS = [
       "🌅 Mañana",
       "08:00–09:00 · Desayuno, checkout y consigna en Staycity Augustine: confirmar que guardan equipaje hasta la tarde.",
       "09:30–11:00 · Book of Kells Experience (propuesta): reservar si abre el Domingo de Pascua. El Libro de Kells, Long Room y exposición inmersiva; calcular 90 minutos.",
-      "11:00–14:30 · Visitas pendientes, paseo y comida: elegir según horario festivo y meteorología.",
+      "11:00–14:30 · Elegir entre el centro y Howth según el horario festivo y el tiempo disponible. Comer antes de recoger las maletas.",
       "🌇 Tarde",
       "14:30–16:00 · Regresar al alojamiento y recoger equipaje.",
       "16:00 · Traslado al aeropuerto. Confirmar frecuencia de autobuses o transporte privado.",
