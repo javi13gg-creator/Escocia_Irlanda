@@ -141,7 +141,7 @@ const DAYS = [
       "Las antiguas prisiones.",
       "Los miradores sobre Edimburgo.",
       "⏱ ️ Visita: 2 horas y 15 minutos.",
-      "El castillo abre a las 09:30 en marzo. Recomiendo reservar la primera franja horaria en su web oficial",
+      "Entrada reservada para las 09:30 · 28 € por persona.",
       "11:45–12:15 · Royal Mile: Descenso por la calle más emblemática del casco antiguo de Edimburgo, que conecta el castillo con el Palacio de Holyrood. Recorreremos sus edificios medievales, tiendas de recuerdos, comercios de whisky y pequeños callejones conocidos como closes. Podemos acercarnos a Lady Stair 's Close y al exterior del Museo de los Escritores.",
       "12:15–12:45 · Catedral de St Giles: Principal templo histórico de Edimburgo, reconocible por su peculiar torre con forma de corona. En su interior destacan las vidrieras, las bóvedas góticas y la capilla de la Orden del Cardo.",
       "⏱ ️ Visita: 30 minutos. Entrada gratuita, con donativo voluntario.",
