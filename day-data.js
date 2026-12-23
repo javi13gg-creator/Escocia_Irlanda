@@ -72,7 +72,7 @@ const DAY_DATA = {
       ],
       [
         "07:00–07:45",
-        "Wallace Monument · exterior"
+        "Wallace Monument · exterior a las 07:00. Si entramos, reajustar la ruta"
       ],
       [
         "07:45–08:05",
@@ -120,7 +120,7 @@ const DAY_DATA = {
       ],
       [
         "15:55–17:10",
-        "Viaducto de Glenfinnan"
+        "Viaducto de Glenfinnan · comprobar calendario del Jacobite"
       ],
       [
         "17:10–17:40",
@@ -579,7 +579,7 @@ const DAY_DATA = {
       ],
       [
         "19:15–21:00",
-        "Cena de despedida"
+        "Cena de despedida · valorar reserva para ocho"
       ],
       [
         "Opcional",
@@ -674,7 +674,7 @@ const DAY_DATA = {
       ],
       [
         "07:00",
-        "Transporte al aeropuerto por confirmar"
+        "Confirmar traslado privado al aeropuerto para seis"
       ],
       [
         "09:30–10:50",
@@ -895,7 +895,7 @@ const DAY_DATA = {
       -6.511,
       "4–11 °C (costa, orientativo)"
     ],
-    "summary": "Irlanda del Norte: excursión por decidir. Ruta de costa orientativa, según operador; tren y horarios de Viernes Santo por confirmar.",
+    "summary": "Excursión en español desde Dublín a Belfast y la Calzada del Gigante. Recorrido orientativo hasta elegir operador.",
     "pack": [
       "Pasaporte y ETA",
       "Ropa de abrigo",
@@ -907,7 +907,7 @@ const DAY_DATA = {
     "plan": [
       [
         "Mañana",
-        "Tren a Belfast o autobús desde Dublín · pendiente"
+        "Salida desde Dublín · consultar hora y punto de encuentro en el bono"
       ],
       [
         "Excursión",
@@ -927,15 +927,15 @@ const DAY_DATA = {
       ],
       [
         "Noche",
-        "Regreso a Dublín · pendiente"
+        "Regreso a Dublín según el horario del operador"
       ]
     ],
     "mode": "driving",
     "stops": [
       [
-        "Belfast",
-        54.597,
-        -5.93
+        "Centro de Dublín",
+        53.3498,
+        -6.2603
       ],
       [
         "Carrickfergus Castle",
@@ -966,6 +966,11 @@ const DAY_DATA = {
         "Belfast",
         54.597,
         -5.93
+      ],
+      [
+        "Centro de Dublín",
+        53.3498,
+        -6.2603
       ]
     ]
   },
@@ -1040,7 +1045,7 @@ const DAY_DATA = {
       ],
       [
         "20:00–21:30",
-        "Cena de despedida"
+        "Cena de despedida · valorar reserva para nueve"
       ],
       [
         "21:30",
@@ -1108,7 +1113,7 @@ const DAY_DATA = {
       ],
       [
         "11:00–14:30",
-        "Paseo por el centro, visitas pendientes y comida"
+        "Centro o Howth según horarios y tiempo disponible. Comida"
       ],
       [
         "14:30–16:00",
